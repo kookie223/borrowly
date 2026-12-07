@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BORROWLY | Nearby Map</title>
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">BORROWLY</div>
+        <a href="index.html" class="map-back">Back Home</a>
+    </header>
+
+    <main class="map-page">
+
+        <h2>Find Nearby Requests</h2>
+        <p>Explore borrowing requests around you.</p>
+
+        <div id="borrowly-map"></div>
+
+        <h3>Nearby Requests</h3>
+
+        <div class="map-request">
+            🧮 <div>
+                <strong>Need a Calculator</strong>
+                <p>1.2 km away</p>
+            </div>
+        </div>
+
+        <div class="map-request">
+            🔧 <div>
+                <strong>Need a Drill</strong>
+                <p>1.5 km away</p>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
