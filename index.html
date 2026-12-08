@@ -1,51 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Borrowly - Chat &amp; Handover</title>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Post a Request</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main class="phone" id="phone">
-    <!-- Background shapes -->
-    <svg class="bg" viewBox="0 0 320 646" aria-hidden="true">
-      <path fill="#c5cbab" d="M0 0H218C196 28 156 40 121 51C86 66 94 96 76 130C60 162 30 186 0 192Z"/>
-      <path fill="#a7ae8c" d="M0 0H101C90 26 76 34 54 44C26 56 20 76 0 92Z"/>
-      <path fill="#cdd4b7" d="M320 548C292 560 296 600 262 616C240 628 236 638 232 646H320Z"/>
-      <path fill="none" stroke="#fff" stroke-width="1.5" d="M0 160C26 138 24 92 54 71C78 54 98 56 120 43C136 32 140 14 141 0"/>
-      <path fill="none" stroke="#fff" stroke-width="1.5" d="M236 646C246 612 288 616 300 580C306 564 312 556 320 552"/>
-    </svg>
+  <main class="screen">
 
-    <div class="notch"></div>
+    <header class="topbar">
+      <a href="#" class="back" aria-label="Go back">
+        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M19 12H5M11 6l-6 6 6 6" />
+        </svg>
+      </a>
+      <h1>Post a Request</h1>
+    </header>
 
-    <svg class="check" viewBox="0 0 92 84" aria-label="Success">
-      <ellipse cx="46" cy="42" rx="45" ry="41"/>
-      <path d="M27 43L39 53L67 29"/>
-    </svg>
+    <form id="request-form" novalidate>
 
-    <h1>Request Accepted!</h1>
-    <p class="subtitle">You’ll be notified when the owner<br>confirms the offer</p>
+      <label class="photo-upload" for="photo">
+        <img id="photo-preview" alt="" hidden />
+        <span class="photo-content" id="photo-content">
+          <svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 8a2 2 0 0 1 2-2h2l1.5-2h7L17 6h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+            <circle cx="12" cy="13" r="3.5" />
+          </svg>
+          <strong>Add item photo</strong>
+          <small>(optional)</small>
+        </span>
+        <input type="file" id="photo" accept="image/*" hidden />
+      </label>
 
-    <section class="card">
-      <svg class="calc" viewBox="0 0 42 58" aria-label="Calculator">
-        <rect x="1" y="1" width="40" height="56" rx="4"/>
-        <rect x="5" y="5" width="32" height="8" rx="2"/>
-        <path d="M1 16H13M29 16H41"/>
-        <rect x="7" y="23" width="6" height="6" rx="2"/><rect x="14.3" y="23" width="6" height="6" rx="2"/><rect x="21.6" y="23" width="6" height="6" rx="2"/><rect x="29" y="23" width="6" height="6" rx="2"/>
-        <rect x="7" y="31" width="6" height="6" rx="2"/><rect x="14.3" y="31" width="6" height="6" rx="2"/><rect x="21.6" y="31" width="6" height="6" rx="2"/><rect x="29" y="31" width="6" height="6" rx="2"/>
-        <rect x="7" y="39" width="6" height="6" rx="2"/><rect x="14.3" y="39" width="6" height="6" rx="2"/><rect x="21.6" y="39" width="6" height="6" rx="2"/><rect x="29" y="39" width="6" height="14" rx="2"/>
-        <rect x="7" y="47" width="6" height="6" rx="2"/><rect x="14.3" y="47" width="6" height="6" rx="2"/><rect x="21.6" y="47" width="6" height="6" rx="2"/>
-      </svg>
-      <div class="divider"></div>
-      <h2>Scientific Calculator</h2>
-      <p class="from">From Mariam</p>
-    </section>
+      <h2>Post a Request</h2>
 
-    <button class="primary" id="viewRequests" type="button">View my requests</button>
-    <a class="home" id="backHome" href="#">&nbsp;Back to Home&nbsp;</a>
+      <div class="field">
+        <input type="text" id="title" name="title" placeholder="What do you need?" required />
+      </div>
+
+      <div class="field">
+        <select id="category" name="category" required>
+          <option value="" selected disabled>Category</option>
+          <option>Tools</option>
+          <option>Electronics</option>
+          <option>Kitchen</option>
+          <option>Outdoor &amp; Camping</option>
+          <option>Books</option>
+          <option>Clothing</option>
+          <option>Other</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <textarea id="description" name="description" rows="4" placeholder="Describe what you need..."></textarea>
+      </div>
+
+      <div class="field has-icon date-field">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="5" width="18" height="16" rx="2" />
+          <path d="M3 10h18M8 3v4M16 3v4M7.5 14h.01M12 14h.01M16.5 14h.01M7.5 17.5h.01M12 17.5h.01M16.5 17.5h.01" />
+        </svg>
+        <input type="date" id="from" name="from" required />
+        <span class="date-placeholder">Needed from</span>
+      </div>
+
+      <div class="field has-icon date-field">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="5" width="18" height="16" rx="2" />
+          <path d="M3 10h18M8 3v4M16 3v4M7.5 14h.01M12 14h.01M16.5 14h.01M7.5 17.5h.01M12 17.5h.01M16.5 17.5h.01" />
+        </svg>
+        <input type="date" id="until" name="until" required />
+        <span class="date-placeholder">Needed until</span>
+      </div>
+
+      <div class="field has-icon">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.800 12 21 12 21z" />
+          <circle cx="12" cy="9.5" r="2.5" />
+        </svg>
+        <input type="text" id="area" name="area" placeholder="Your area" required />
+      </div>
+
+      <p class="message" id="message" role="status" aria-live="polite"></p>
+
+      <button type="submit" class="submit">Post a Request</button>
+    </form>
   </main>
+
   <script src="script.js"></script>
 </body>
 </html>

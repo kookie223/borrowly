@@ -1,0 +1,260 @@
+/* ---------- Tokens ---------- */
+:root {
+  --forest-dark: #1f3a35;
+  --forest-text: #2e4a45;
+  --mist-light: #c9d3bd;
+  --mist-mid: #a8b79a;
+  --mist-deep: #8b9d7e;
+  --field-bg: #f6f6f1;
+  --field-text: #2a2f2c;
+  --placeholder: #4a524d;
+  --radius: 12px;
+
+  /* Swap this for your own background image if you have one, e.g.
+     url("images/forest.jpg") */
+  --bg-image: none;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #f1f1f1;
+  color: var(--field-text);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* ---------- Screen (phone-sized column) ---------- */
+.screen {
+  width: 100%;
+  max-width: 440px;
+  min-height: 100vh;
+  padding: 28px 18px 28px;
+  position: relative;
+  background-color: var(--mist-mid);
+  background-image:
+    var(--bg-image),
+    radial-gradient(ellipse at 15% 0%, rgba(70, 100, 70, 0.55), transparent 45%),
+    radial-gradient(ellipse at 100% 12%, rgba(60, 90, 65, 0.45), transparent 40%),
+    radial-gradient(ellipse at 90% 55%, rgba(80, 105, 75, 0.35), transparent 40%),
+    radial-gradient(ellipse at 0% 100%, rgba(60, 90, 65, 0.5), transparent 45%),
+    radial-gradient(ellipse at 100% 100%, rgba(60, 90, 65, 0.5), transparent 40%),
+    linear-gradient(180deg, var(--mist-mid) 0%, var(--mist-light) 45%, var(--mist-mid) 100%);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 480px) {
+  body { padding: 24px 0; }
+  .screen {
+    min-height: 900px;
+    border-radius: 28px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.18);
+  }
+}
+
+/* ---------- Top bar ---------- */
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  height: 48px;
+  margin-bottom: 18px;
+}
+
+.topbar h1 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--forest-text);
+}
+
+.back {
+  position: absolute;
+  left: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+}
+
+/* ---------- Photo upload ---------- */
+.photo-upload {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: 100px;
+  margin: 0 6px 18px;
+  background: rgba(246, 246, 241, 0.85);
+  border: 1.5px dashed #b4b9ae;
+  border-radius: 18px;
+  cursor: pointer;
+  overflow: hidden;
+  text-align: center;
+  color: var(--field-text);
+  transition: background 0.2s;
+}
+
+.photo-upload:hover { background: rgba(246, 246, 241, 0.97); }
+.photo-upload:focus-within { outline: 2px solid var(--forest-dark); outline-offset: 2px; }
+
+.photo-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  font-size: 0.95rem;
+}
+
+.photo-content small { font-weight: 700; font-size: 0.8rem; }
+
+.photo-upload img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ---------- Section heading ---------- */
+h2 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--field-text);
+  margin: 0 0 8px 4px;
+}
+
+/* ---------- Fields ---------- */
+.field {
+  position: relative;
+  margin-bottom: 14px;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  font: inherit;
+  font-size: 0.85rem;
+  color: var(--field-text);
+  background: var(--field-bg);
+  border: 1.5px solid transparent;
+  border-radius: var(--radius);
+  padding: 14px 14px;
+  outline: none;
+  appearance: none;
+  -webkit-appearance: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.field select {
+  cursor: pointer;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%232a2f2c' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M6 9l6 6 6-6'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+}
+
+.field select:invalid { color: var(--placeholder); }
+
+.field textarea {
+  resize: none;
+  min-height: 105px;
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+  color: var(--placeholder);
+  opacity: 1;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: var(--forest-dark);
+  box-shadow: 0 0 0 3px rgba(31, 58, 53, 0.15);
+}
+
+.field.invalid input,
+.field.invalid select {
+  border-color: #b3402f;
+}
+
+/* Fields with a leading icon */
+.field.has-icon { margin-top: 6px; margin-bottom: 18px; }
+
+.field.has-icon svg {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--field-text);
+  pointer-events: none;
+}
+
+.field.has-icon input { padding-left: 50px; }
+
+/* ---------- Message + button ---------- */
+.message {
+  min-height: 1.2em;
+  margin: 4px 4px 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #7a2a1d;
+}
+
+.message.success { color: var(--forest-dark); }
+
+.submit {
+  margin-top: auto;
+  width: 100%;
+  padding: 16px;
+  font: inherit;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #fff;
+  background: var(--forest-dark);
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.submit:hover { background: #17302b; }
+.submit:active { transform: scale(0.99); }
+.submit:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+
+/* ---------- Date fields (Safari / Chrome on macOS) ---------- */
+.date-field input[type="date"] {
+  min-height: 48px;
+  color: var(--field-text);
+}
+
+/* hide the native "mm/dd/yyyy" text until a date is picked */
+.date-field input[type="date"]:not(.filled) { color: transparent; }
+.date-field input[type="date"]:not(.filled)::-webkit-datetime-edit { color: transparent; }
+
+.date-placeholder {
+  position: absolute;
+  left: 50px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.85rem;
+  color: var(--placeholder);
+  pointer-events: none;
+}
+
+.date-field input.filled + .date-placeholder { display: none; }
+
+/* Clean tap/click feel on Mac trackpads */
+button, label, select { -webkit-tap-highlight-color: transparent; }
