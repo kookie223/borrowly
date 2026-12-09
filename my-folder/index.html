@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Borrowly - Chat &amp; Handover</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="phone" id="phone">
+    <!-- Background shapes -->
+    <svg class="bg" viewBox="0 0 320 646" aria-hidden="true">
+      <path fill="#c5cbab" d="M0 0H218C196 28 156 40 121 51C86 66 94 96 76 130C60 162 30 186 0 192Z"/>
+      <path fill="#a7ae8c" d="M0 0H101C90 26 76 34 54 44C26 56 20 76 0 92Z"/>
+      <path fill="#cdd4b7" d="M320 548C292 560 296 600 262 616C240 628 236 638 232 646H320Z"/>
+      <path fill="none" stroke="#fff" stroke-width="1.5" d="M0 160C26 138 24 92 54 71C78 54 98 56 120 43C136 32 140 14 141 0"/>
+      <path fill="none" stroke="#fff" stroke-width="1.5" d="M236 646C246 612 288 616 300 580C306 564 312 556 320 552"/>
+    </svg>
+
+    <div class="notch"></div>
+
+    <svg class="check" viewBox="0 0 92 84" aria-label="Success">
+      <ellipse cx="46" cy="42" rx="45" ry="41"/>
+      <path d="M27 43L39 53L67 29"/>
+    </svg>
+
+    <h1>Request Accepted!</h1>
+    <p class="subtitle">You’ll be notified when the owner<br>confirms the offer</p>
+
+    <section class="card">
+      <svg class="calc" viewBox="0 0 42 58" aria-label="Calculator">
+        <rect x="1" y="1" width="40" height="56" rx="4"/>
+        <rect x="5" y="5" width="32" height="8" rx="2"/>
+        <path d="M1 16H13M29 16H41"/>
+        <rect x="7" y="23" width="6" height="6" rx="2"/><rect x="14.3" y="23" width="6" height="6" rx="2"/><rect x="21.6" y="23" width="6" height="6" rx="2"/><rect x="29" y="23" width="6" height="6" rx="2"/>
+        <rect x="7" y="31" width="6" height="6" rx="2"/><rect x="14.3" y="31" width="6" height="6" rx="2"/><rect x="21.6" y="31" width="6" height="6" rx="2"/><rect x="29" y="31" width="6" height="6" rx="2"/>
+        <rect x="7" y="39" width="6" height="6" rx="2"/><rect x="14.3" y="39" width="6" height="6" rx="2"/><rect x="21.6" y="39" width="6" height="6" rx="2"/><rect x="29" y="39" width="6" height="14" rx="2"/>
+        <rect x="7" y="47" width="6" height="6" rx="2"/><rect x="14.3" y="47" width="6" height="6" rx="2"/><rect x="21.6" y="47" width="6" height="6" rx="2"/>
+      </svg>
+      <div class="divider"></div>
+      <h2>Scientific Calculator</h2>
+      <p class="from">From Mariam</p>
+    </section>
+
+    <button class="primary" id="viewRequests" type="button">View my requests</button>
+    <a class="home" id="backHome" href="#">&nbsp;Back to Home&nbsp;</a>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
