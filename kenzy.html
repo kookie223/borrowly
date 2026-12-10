@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BORROWLY | Borrow and Lend</title>
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+<header class="navbar">
+
+    <div class="logo">
+        BORROWLY
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="request.html">Requests</a>
+        <a href="#">Browse</a>
+        <a href="#">About Us</a>
+    </nav>
+
+    <button class="login-btn">Log In</button>
+
+</header>
+
+<!-- Main Homepage Content -->
+<main class="home-content">
+
+    <div class="welcome">
+        <h2>Need something?</h2>
+        <p>Borrow nearby.</p>
+    </div>
+
+    <div class="search-box" id="search">
+        <input type="text" placeholder="What do you need to borrow?">
+        <button>Search</button>
+    </div>
+
+    <h3>Browse Categories</h3>
+
+    <div class="categories">
+        <div class="category">🎓<p>Study</p></div>
+        <div class="category">💻<p>Tech</p></div>
+        <div class="category">🏠<p>Home</p></div>
+        <div class="category">🛠️<p>Tools</p></div>
+    </div>
+
+</main>
+
+
+
+<section class="requests-section" id="requests">
+
+    <div class="section-heading">
+        <h3>Requests Near You</h3>
+        <a href="request.html">See all ›</a>
+    </div>
+
+    <div class="request-card" data-category="study">
+
+        <div class="item-icon">🧮</div>
+
+        <div class="request-info">
+            <h4>Need a calculator</h4>
+            <p>📍 1.2km away</p>
+            <p>📅 Oct 30 - Nov 1</p>
+            <small>For my exam!</small>
+        </div>
+
+    </div>
+
+    <div class="request-card" data-category="tools">
+        <div class="item-icon">🔧</div>
+
+        <div class="request-info">
+            <h4>Need a Drill</h4>
+            <p>📍 1.5km away</p>
+            <p>📅 Oct 31 - Nov 2</p>
+            <small>DIY project</small>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<!-- Bottom Navigation Bar -->
+
+<footer class="bottom-nav">
+
+    <a href="index.html" class="nav-item active">
+        <span>⌂</span>
+        <p>Home</p>
+    </a>
+
+    <a href="#search" class="nav-item">
+        <span>⌕</span>
+        <p>Search</p>
+    </a>
+
+<a href="map.html" class="nav-item">
+    <span>📍</span>
+    <p>Maps</p>
+</a>
+
+    <a href="#requests" class="nav-item">
+        <span>▤</span>
+        <p>Requests</p>
+    </a>
+
+    <a href="#" class="nav-item">
+        <span>●</span>
+        <p>Profile</p>
+    </a>
+
+</footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
