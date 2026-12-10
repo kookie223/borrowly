@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking & Borrowing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="page">
+
+        <h2 class="page-title">Booking & Borrowing</h2>
+
+        <div class="phone">
+
+            <div class="dynamic-island"></div>
+
+            <header class="chat-header">
+
+                <button class="back-button" onclick="goBack()">
+                    &#8592;
+                </button>
+
+                <h3>Chat</h3>
+
+            </header>
+
+            <div class="contact">
+
+                <div class="profile-icon">
+                    <svg viewBox="0 0 40 40">
+                        <circle cx="20" cy="20" r="16"
+                            fill="none" stroke="black" stroke-width="2"/>
+                        <circle cx="20" cy="15" r="5"
+                            fill="none" stroke="black" stroke-width="2"/>
+                        <path d="M10 31 Q20 19 30 31"
+                            fill="none" stroke="black" stroke-width="2"/>
+                    </svg>
+                </div>
+
+                <span>Ahmed - Calculator request</span>
+
+            </div>
+
+            <main class="chat-messages" id="chatMessages">
+
+                <div class="message received">
+                    <p>Can we meet near<br> the library?</p>
+                    <span>2:15pm</span>
+                </div>
+
+                <div class="message sent">
+                    <p>Yes, tomorrow at 2pm</p>
+                    <span>2:17pm</span>
+                </div>
+
+                <div class="message received second-message">
+                    <p>I'll bring it back on<br> Friday.</p>
+                    <span>2:20pm</span>
+                </div>
+
+            </main>
+
+            <form class="message-form" id="messageForm">
+
+                <input
+                    type="text"
+                    id="messageInput"
+                    placeholder="Type a message..."
+                    autocomplete="off"
+                >
+
+                <button type="submit" class="send-button">
+                    <svg viewBox="0 0 50 50">
+                        <path d="M5 5 L45 25 L5 45 L13 25 Z"
+                            fill="none"
+                            stroke="black"
+                            stroke-width="2"
+                            stroke-linejoin="round"/>
+                        <path d="M13 25 L45 25"
+                            stroke="black"
+                            stroke-width="2"/>
+                    </svg>
+                </button>
+
+            </form>
+
+            <button class="booking-button" onclick="viewBooking()">
+                View Booking details
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

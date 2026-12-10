@@ -1,0 +1,288 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+
+.page {
+    min-height: 100vh;
+    padding-top: 38px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.page-title {
+    width: 302px;
+    color: #b8b8b8;
+    font-size: 16px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.phone {
+    width: 302px;
+    height: 657px;
+    position: relative;
+    overflow: hidden;
+    background-color: #e4e6ce;
+    padding: 0 14px;
+}
+
+/* Decorative background shapes */
+
+.phone::before {
+    content: "";
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    top: -65px;
+    left: -70px;
+    background: #aeb99a;
+    border-radius: 50%;
+    opacity: 0.8;
+}
+
+.phone::after {
+    content: "";
+    position: absolute;
+    width: 140px;
+    height: 160px;
+    bottom: -95px;
+    right: -95px;
+    background: #b5c1a0;
+    border-radius: 50%;
+    opacity: 0.8;
+}
+
+/* Decorative curved lines */
+
+.phone {
+    background-image:
+        radial-gradient(ellipse at 0% 8%,
+        transparent 34%, rgba(255,255,255,0.65) 34.5%,
+        transparent 35.5%),
+        radial-gradient(ellipse at 100% 100%,
+        transparent 38%, rgba(255,255,255,0.65) 38.5%,
+        transparent 39.5%);
+}
+
+.dynamic-island {
+    position: absolute;
+    top: 13px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 102px;
+    height: 20px;
+    background: black;
+    border-radius: 20px;
+    z-index: 2;
+}
+
+/* Header */
+
+.chat-header {
+    position: relative;
+    z-index: 1;
+    height: 86px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 10px;
+}
+
+.chat-header h3 {
+    font-size: 16px;
+    color: #3e594b;
+}
+
+.back-button {
+    position: absolute;
+    left: 15px;
+    bottom: 9px;
+    border: none;
+    background: #f7f6e9;
+    border-radius: 50%;
+    width: 27px;
+    height: 27px;
+    font-size: 23px;
+    line-height: 20px;
+    cursor: pointer;
+}
+
+/* Contact information */
+
+.contact {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    height: 55px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #35483b;
+}
+
+.profile-icon {
+    width: 34px;
+    height: 34px;
+}
+
+.profile-icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+/* Messages */
+
+.chat-messages {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    padding-top: 28px;
+    gap: 20px;
+}
+
+.message {
+    display: flex;
+    flex-direction: column;
+    width: fit-content;
+    max-width: 155px;
+}
+
+.message p {
+    border: 2px solid #202020;
+    border-radius: 12px;
+    padding: 9px 10px;
+    font-size: 12px;
+    font-weight: bold;
+    line-height: 17px;
+    color: #161616;
+    background: transparent;
+    text-align: center;
+    min-height: 59px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.message span {
+    font-size: 11px;
+    font-weight: bold;
+    color: #111;
+    margin-top: 3px;
+}
+
+.received {
+    align-self: flex-end;
+}
+
+.received p {
+    border-bottom-right-radius: 3px;
+}
+
+.received span {
+    text-align: right;
+}
+
+.sent {
+    align-self: flex-start;
+}
+
+.sent p {
+    border-bottom-left-radius: 3px;
+}
+
+.second-message {
+    margin-top: 1px;
+}
+
+/* Message input */
+
+.message-form {
+    position: absolute;
+    z-index: 2;
+    bottom: 84px;
+    left: 14px;
+    right: 14px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.message-form input {
+    width: 208px;
+    height: 54px;
+    border: 1px solid #aaa99a;
+    border-radius: 12px;
+    padding: 0 17px;
+    background: #fbfaf1;
+    outline: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.message-form input::placeholder {
+    color: #222;
+    opacity: 1;
+}
+
+.send-button {
+    width: 40px;
+    height: 45px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.send-button svg {
+    width: 100%;
+    height: 100%;
+}
+
+/* Booking button */
+
+.booking-button {
+    position: absolute;
+    z-index: 2;
+    bottom: 20px;
+    left: 14px;
+    width: calc(100% - 28px);
+    height: 41px;
+    background: #315c4f;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* Hover effects */
+
+.booking-button:hover {
+    background: #264a40;
+}
+
+.send-button:hover {
+    opacity: 0.7;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 400px) {
+    .page {
+        padding-top: 20px;
+    }
+
+    .phone {
+        max-width: 100%;
+    }
+}
