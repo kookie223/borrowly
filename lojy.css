@@ -1,0 +1,312 @@
+
+/* GENERAL PAGE SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    padding: 35px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* PAGE TITLE */
+.page-title {
+    width: 370px;
+    max-width: 100%;
+    color: #b7b7b7;
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 13px;
+}
+
+/* MAIN PHONE SCREEN */
+.phone-screen {
+    width: 370px;
+    max-width: 100%;
+    min-height: 730px;
+    padding: 10px 16px 45px;
+
+    background-image:
+    linear-gradient(
+        rgba(181, 192, 153, 0.55),
+        rgba(181, 192, 153, 0.55)
+        ),
+        url("./backgroung\ img.jpg");
+        
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    position: relative;
+    overflow: hidden;
+}
+
+/* PHONE NOTCH */
+.notch {
+    width: 115px;
+    height: 24px;
+    background-color: #000;
+    border-radius: 20px;
+    margin: 0 auto 4px;
+}
+
+/* HEADER */
+.header {
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.header h2 {
+    font-size: 18px;
+    color: white;
+    font-weight: bold;
+}
+
+.back-button {
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 30px;
+    height: 30px;
+    border: none;
+    border-radius: 50%;
+    background-color: #fff;
+    font-size: 25px;
+    line-height: 25px;
+    cursor: pointer;
+    color: #222;
+}
+
+/* RETURNED ITEM CARD */
+.item-card {
+    background-color: #faf8f1;
+    border-radius: 13px;
+    min-height: 120px;
+    padding: 14px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 0 10px 13px;
+}
+
+.calculator-icon {
+    width: 60px;
+    height: 78px;
+    flex-shrink: 0;
+}
+
+.item-info {
+    padding-top: 0;
+}
+
+.item-info h3 {
+    font-size: 17px;
+    color: #111;
+    margin-bottom: 5px;
+}
+
+.item-info p {
+    font-size: 14px;
+    font-weight: bold;
+    color: #111;
+}
+
+/* HORIZONTAL LINES */
+hr {
+    border: none;
+    border-top: 1px solid rgba(30, 45, 28, 0.8);
+    margin: 13px 0 30px;
+}
+
+/* REVIEW SECTION */
+.review-section {
+    padding: 0 17px;
+}
+
+.review-section h3 {
+    font-size: 17px;
+    color: #111;
+    margin-bottom: 7px;
+}
+
+/* STARS */
+.stars {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 3px 12px;
+}
+
+.star {
+    font-size: 48px;
+    color: transparent;
+    -webkit-text-stroke: 2px black;
+    cursor: pointer;
+    transition: 0.2s;
+    line-height: 1.2;
+}
+
+.star.active {
+    color: #e5b84c;
+    -webkit-text-stroke: 1.5px black;
+}
+
+.star:hover {
+    transform: scale(1.12);
+}
+
+/* REVIEW TEXT BOX */
+textarea {
+    width: 100%;
+    height: 95px;
+    resize: none;
+    background-color: #faf8f1;
+    border: none;
+    border-radius: 13px;
+    padding: 13px 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    color: #222;
+    outline: none;
+    margin-bottom: 20px;
+}
+
+textarea::placeholder {
+    color: #222;
+    opacity: 1;
+}
+
+/* SUBMIT BUTTON */
+.submit-button {
+    width: 100%;
+    height: 43px;
+    background-color: #203e36;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-button:hover {
+    background-color: #31584d;
+    transform: translateY(-2px);
+}
+
+.submit-button:active {
+    transform: scale(0.98);
+}
+
+/* MESSAGE AFTER SUBMISSION */
+#message {
+    text-align: center;
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 10px;
+    color: #203e36;
+}
+
+/* HISTORY SECTION */
+.history-section {
+    padding: 0;
+}
+
+.history-section h3 {
+    color: white;
+    font-size: 17px;
+    margin-bottom: 14px;
+}
+
+/* PAST BORROWING CARD */
+.history-card {
+    background-color: #faf8f1;
+    border-radius: 13px;
+    min-height: 94px;
+    padding: 10px 15px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 40px;
+    margin: 0 3px;
+}
+
+.history-card .calculator-icon {
+    width: 55px;
+    height: 72px;
+}
+
+.history-info {
+    text-align: center;
+    flex: 1;
+    margin-right: 20px;
+}
+
+.history-info h3 {
+    color: #263c35;
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.history-info p {
+    color: #263c35;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 400px) {
+    body {
+        padding: 20px 10px;
+    }
+    
+    .phone-screen {
+        width: 100%;
+    }
+    
+    .star {
+        font-size: 43px;
+    }
+    
+    .item-info h3 {
+        font-size: 15px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

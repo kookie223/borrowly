@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reviews, Rating & History</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h2 class="page-title">Reviews, Rating & History</h2>
+
+    <main class="phone-screen">
+
+        <!-- Phone notch -->
+        <div class="notch"></div>
+
+        <!-- Header -->
+        <header class="header">
+            <button class="back-button" onclick="goBack()" aria-label="Go back">
+                &#8592;
+            </button>
+            <h2>Reviews & History</h2>
+        </header>
+
+        <!-- Returned item -->
+        <section class="item-card">
+
+            <svg class="calculator-icon" viewBox="0 0 70 90"
+                 fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="8" y="3" width="54" height="83"
+                      rx="6" stroke="#111" stroke-width="3"/>
+                <rect x="14" y="9" width="42" height="12"
+                      rx="2" stroke="#111" stroke-width="2.5"/>
+                <g stroke="#111" stroke-width="2.5">
+                    <rect x="14" y="28" width="9" height="8" rx="2"/>
+                    <rect x="30" y="28" width="9" height="8" rx="2"/>
+                    <rect x="46" y="28" width="9" height="8" rx="2"/>
+
+                    <rect x="14" y="42" width="9" height="8" rx="2"/>
+                    <rect x="30" y="42" width="9" height="8" rx="2"/>
+                    <rect x="46" y="42" width="9" height="8" rx="2"/>
+
+                    <rect x="14" y="56" width="9" height="8" rx="2"/>
+                    <rect x="30" y="56" width="9" height="8" rx="2"/>
+                    <rect x="46" y="56" width="9" height="8" rx="2"/>
+
+                    <rect x="14" y="70" width="9" height="8" rx="2"/>
+                    <rect x="30" y="70" width="9" height="8" rx="2"/>
+                    <rect x="46" y="70" width="9" height="8" rx="2"/>
+                </g>
+            </svg>
+
+            <div class="item-info">
+                <h3>Scientific Calculator</h3>
+                <p>• Returned</p>
+            </div>
+
+        </section>
+
+        <hr>
+
+        <!-- Rating section -->
+        <section class="review-section">
+
+            <h3>Your Rating:</h3>
+
+            <div class="stars" id="stars">
+                <span class="star" data-rating="1">&#9733;</span>
+                <span class="star" data-rating="2">&#9733;</span>
+                <span class="star" data-rating="3">&#9733;</span>
+                <span class="star" data-rating="4">&#9733;</span>
+                <span class="star" data-rating="5">&#9733;</span>
+            </div>
+
+            <textarea
+                id="reviewText"
+                placeholder="Write a review..."
+            ></textarea>
+
+            <button class="submit-button" id="submitReview">
+                Submit Review
+            </button>
+
+            <p id="message"></p>
+
+        </section>
+
+        <hr>
+
+        <!-- Past borrowings -->
+        <section class="history-section">
+
+            <h3>Past Borrowings</h3>
+
+            <div class="history-card">
+
+                <svg class="calculator-icon" viewBox="0 0 70 90"
+                     fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="8" y="3" width="54" height="83"
+                          rx="6" stroke="#111" stroke-width="3"/>
+                    <rect x="14" y="9" width="42" height="12"
+                          rx="2" stroke="#111" stroke-width="2.5"/>
+                    <g stroke="#111" stroke-width="2.5">
+                        <rect x="14" y="28" width="9" height="8" rx="2"/>
+                        <rect x="30" y="28" width="9" height="8" rx="2"/>
+                        <rect x="46" y="28" width="9" height="8" rx="2"/>
+                        <rect x="14" y="42" width="9" height="8" rx="2"/>
+                        <rect x="30" y="42" width="9" height="8" rx="2"/>
+                        <rect x="46" y="42" width="9" height="8" rx="2"/>
+                        <rect x="14" y="56" width="9" height="8" rx="2"/>
+                        <rect x="30" y="56" width="9" height="8" rx="2"/>
+                        <rect x="46" y="56" width="9" height="8" rx="2"/>
+                        <rect x="14" y="70" width="9" height="8" rx="2"/>
+                        <rect x="30" y="70" width="9" height="8" rx="2"/>
+                        <rect x="46" y="70" width="9" height="8" rx="2"/>
+                    </g>
+                </svg>
+
+                <div class="history-info">
+                    <h3>Calculator</h3>
+                    <p>Oct 30 - Nov 1</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
