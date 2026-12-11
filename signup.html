@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="signup.css">
+</head>
+<body>
+
+    <div class="phone">
+
+        <div class="header">
+            <div class="notch"></div>
+
+            <div class="header-content">
+                <h1>Sign up</h1>
+                <p>Create your new account</p>
+            </div>
+        </div>
+
+        <div class="signup-container">
+
+            <form id="signupForm">
+
+                <div class="form-group">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="mobile">Mobile No.</label>
+                    <input type="tel" id="mobile" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password</label>
+                    <input type="password" id="confirmPassword" required>
+                </div>
+
+                <div class="terms">
+                    <input type="checkbox" id="terms">
+                    <label for="terms">
+                        I agree with <strong>Privacy Terms & Conditions</strong>
+                    </label>
+                </div>
+
+                <button type="submit" class="signup-button">
+                    SIGN UP
+                </button>
+
+                <p class="login-text">
+                    Already have an Account?
+                </p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="signup.js"></script>
+</body>
+</html>
