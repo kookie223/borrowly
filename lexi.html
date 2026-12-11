@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="phone-screen">
+
+        <!-- Decorative background -->
+        <svg class="decoration" viewBox="0 0 390 846"
+             preserveAspectRatio="none">
+
+            <!-- Top background shapes -->
+            <path d="M0 0 H175 Q165 125 0 175 Z"
+                  fill="#A4AA8C"/>
+            <path d="M0 0 H285 Q265 130 145 155 Q70 165 0 225 Z"
+                  fill="#B5BA9D"/>
+            <path d="M175 0 Q180 105 95 145 Q15 180 0 275"
+                  fill="none" stroke="#F9F6EA" stroke-width="3"/>
+
+            <!-- Top right leaves -->
+            <g fill="#929B78">
+                <path d="M315 48 Q350 18 390 25 Q365 52 315 48"/>
+                <path d="M300 65 Q350 40 390 65 Q350 83 300 65"/>
+                <path d="M345 82 Q370 45 390 43 Q382 90 345 82"/>
+                <path d="M300 112 Q340 65 390 60 Q355 120 300 112"/>
+                <path d="M365 130 Q380 90 390 85 L390 150 Q370 145 365 130"/>
+            </g>
+
+            <!-- Bottom left leaves -->
+            <g fill="#929B78">
+                <path d="M0 745 Q30 770 0 820 Z"/>
+                <path d="M0 790 Q35 760 45 745 Q35 800 0 830"/>
+                <path d="M0 825 Q35 800 65 800 Q35 840 0 846"/>
+            </g>
+
+            <!-- Bottom right leaves -->
+            <g fill="#A4AA8C">
+                <path d="M390 700 Q350 745 390 790 Z"/>
+                <path d="M390 760 Q350 750 330 790 Q370 795 390 760"/>
+                <path d="M390 800 Q350 790 335 830 Q370 840 390 800"/>
+            </g>
+
+        </svg>
+
+        <!-- Header -->
+        <header class="header">
+
+            <button class="back-button" aria-label="Go back">
+                &#8592;
+            </button>
+
+            <h1>Booking Details</h1>
+
+        </header>
+
+
+        <!-- Booking information card -->
+        <section class="booking-card">
+
+            <div class="item-details">
+
+                <div class="calculator-icon">
+                    <svg viewBox="0 0 60 80">
+                        <rect x="4" y="3" width="52" height="74"
+                              rx="5" fill="none"
+                              stroke="currentColor" stroke-width="3"/>
+                        <rect x="10" y="9" width="40" height="13"
+                              rx="2" fill="none"
+                              stroke="currentColor" stroke-width="2.5"/>
+
+                        <g fill="none" stroke="currentColor"
+                           stroke-width="2.5">
+                            <rect x="10" y="29" width="8" height="8" rx="2"/>
+                            <rect x="25" y="29" width="8" height="8" rx="2"/>
+                            <rect x="40" y="29" width="8" height="8" rx="2"/>
+
+                            <rect x="10" y="42" width="8" height="8" rx="2"/>
+                            <rect x="25" y="42" width="8" height="8" rx="2"/>
+                            <rect x="40" y="42" width="8" height="8" rx="2"/>
+
+                            <rect x="10" y="55" width="8" height="8" rx="2"/>
+                            <rect x="25" y="55" width="8" height="8" rx="2"/>
+                            <rect x="40" y="55" width="8" height="8" rx="2"/>
+
+                            <rect x="10" y="68" width="8" height="5" rx="1"/>
+                            <rect x="25" y="68" width="8" height="5" rx="1"/>
+                            <rect x="40" y="68" width="8" height="5" rx="1"/>
+                        </g>
+                    </svg>
+                </div>
+
+                <div class="item-text">
+                    <h2>Scientific Calculator</h2>
+                    <p>Borrowed with Ahmed</p>
+                </div>
+
+            </div>
+
+
+            <div class="divider"></div>
+
+
+            <!-- Terms -->
+            <div class="info-row">
+
+                <div class="small-icon money-icon">$</div>
+
+                <div>
+                    <h3>Terms</h3>
+                    <p>Optional fee : 50 egp</p>
+                </div>
+
+            </div>
+
+
+            <div class="divider"></div>
+
+
+            <!-- Payment status -->
+            <div class="info-row">
+
+                <div class="small-icon card-icon">
+                    <span></span>
+                </div>
+
+                <div>
+                    <h3>Payment status</h3>
+                    <p>Not required</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Borrowing progress card -->
+        <section class="progress-card">
+
+            <h2>Borrowing Progress</h2>
+
+            <div class="timeline">
+
+                <div class="timeline-item completed">
+                    <div class="timeline-number">&#10003;</div>
+                    <p>Order confirmed</p>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-number">2</div>
+                    <p>Awaiting Pickup</p>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-number">3</div>
+                    <p>Borrowed</p>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-number">4</div>
+                    <p>Returned</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Action buttons -->
+        <section class="actions">
+
+            <button class="pickup-button">
+                Mark as picked up
+            </button>
+
+            <button class="returned-button">
+                Mark as returned
+            </button>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,315 @@
+
+/* General page styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f2f2f2;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px;
+}
+
+
+/* Main phone screen */
+.phone-screen {
+    width: 100%;
+    max-width: 390px;
+    aspect-ratio: 390 / 846;
+    min-height: 650px;
+    position: relative;
+    overflow: hidden;
+    background-color: #f1efda;
+    padding: 35px 16px 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* Decorative background */
+.decoration {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+}
+
+
+/* Header */
+.header {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.header h1 {
+    font-size: 20px;
+    color: #294c44;
+    font-weight: 700;
+    margin-top: 18px;
+}
+
+.back-button {
+    position: absolute;
+    left: 18px;
+    top: -5px;
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 50%;
+    background-color: #faf8ef;
+    color: #222;
+    font-size: 25px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* Booking information card */
+.booking-card {
+    position: relative;
+    z-index: 1;
+    background-color: #faf8f0;
+    border-radius: 16px;
+    padding: 17px 14px;
+    margin-top: 53px;
+    color: #38574f;
+}
+
+
+/* Item details */
+.item-details {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 15px;
+}
+
+.calculator-icon {
+    width: 48px;
+    height: 72px;
+    flex-shrink: 0;
+    color: #292929;
+}
+
+.calculator-icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.item-text h2 {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.item-text p {
+    font-size: 12px;
+    color: #77796f;
+}
+
+
+/* Dividers */
+.divider {
+    height: 1.5px;
+    background-color: #d5d2c7;
+    width: 100%;
+}
+
+
+/* Information rows */
+.info-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 5px;
+}
+
+.info-row h3 {
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 3px;
+}
+
+.info-row p {
+    font-size: 12px;
+    color: #77796f;
+}
+
+
+/* Money icon */
+.small-icon {
+    width: 23px;
+    height: 23px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #333;
+}
+
+.money-icon {
+    border: 2px solid #333;
+    border-radius: 50%;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+
+/* Payment card icon */
+.card-icon {
+    width: 25px;
+    height: 17px;
+    border: 2px solid #333;
+    border-radius: 3px;
+    position: relative;
+}
+
+.card-icon span {
+    position: absolute;
+    top: 4px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: #333;
+}
+
+
+/* Borrowing progress */
+.progress-card {
+    position: relative;
+    z-index: 1;
+    background-color: #faf8f0;
+    border-radius: 17px;
+    padding: 22px 20px;
+    margin-top: 38px;
+    min-height: 175px;
+    color: #38574f;
+}
+
+.progress-card h2 {
+    font-size: 19px;
+    margin-bottom: 18px;
+}
+
+
+/* Timeline */
+.timeline {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    gap: 0;
+    padding-left: 0;
+}
+
+.timeline-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 26px;
+    position: relative;
+}
+
+.timeline-item:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    left: 8px;
+    top: 18px;
+    width: 2px;
+    height: 13px;
+    background-color: #b9c3ad;
+}
+
+.timeline-number {
+    width: 17px;
+    height: 17px;
+    border-radius: 50%;
+    background-color: #aab69b;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.completed .timeline-number {
+    background-color: #31564d;
+}
+
+.timeline-item p {
+    font-size: 10px;
+    color: #606d62;
+}
+
+
+/* Action buttons */
+.actions {
+    position: relative;
+    z-index: 1;
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding-top: 30px;
+}
+
+.actions button {
+    width: 100%;
+    height: 48px;
+    border-radius: 13px;
+    font-size: 16px;
+    font-weight: 700;
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+}
+
+
+/* Picked up button */
+.pickup-button {
+    background-color: #31584f;
+    color: white;
+    border: none;
+}
+
+
+/* Returned button */
+.returned-button {
+    background-color: #faf8f0;
+    color: #38574f;
+    border: none;
+}
+
+
+/* Button hover effects */
+.pickup-button:hover {
+    background-color: #26483f;
+}
+
+.returned-button:hover {
+    background-color: #e8e6d9;
+}
+
+
+/* Smaller screens */
+@media (max-width: 400px) {
+    body {
+        padding: 0;
+    }
+
+    .phone-screen {
+        width: 100%;
+    }
+}
