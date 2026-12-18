@@ -576,3 +576,8 @@ body {
     font-size: 12px;
     margin-top: 5px;
 }
+.request-link {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
