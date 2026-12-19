@@ -1,92 +1,73 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BORROWLY | Request Details</title>
-    <link rel="stylesheet" href="kenzy.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Request - Neighborly</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
 </head>
-<body>
 
-    <main class="details-page">
+<body class="request-page">
 
-        <header class="details-header">
-            <a href="kenzy.html">←</a>
-            <h2>Scientific Calculator</h2>
-        </header>
+  <header class="request-header">
+    <a href="index.html" class="back-button">←</a>
+    <h1>Create Request</h1>
+  </header>
 
-<!-- Request Information Card -->
+  <div class="request-intro">
+    <h2>What do you need?</h2>
+    <p>Ask your neighbors to lend a helping hand.</p>
+  </div>
 
-<section class="details-card">
+  <form id="requestForm" class="request-form">
 
-    <div class="item-details">
+    <label for="title">What are you looking for?</label>
+    <input type="text" id="title" name="title"
+      placeholder="e.g. Need a calculator" required>
 
-        <div class="calculator-icon">
-            🧮
-        </div>
+    <label for="category">Choose a category</label>
+    <select id="category" name="category" required>
+      <option value="">Select category</option>
+      <option value="Study">Study</option>
+      <option value="Tech">Tech</option>
+      <option value="Home">Home</option>
+      <option value="Tools">Tools</option>
+    </select>
 
-        <div class="borrower-info">
-            <h3>Mariam</h3>
-            <p>📍 1.2km away</p>
-            <p>📅 Oct 30 - Nov 1</p>
-        </div>
+    <label for="date">When do you need it?</label>
+    <input type="text" id="date" name="date"
+      placeholder="e.g. Nov 2 – Nov 4" required>
 
-    </div>
+    <label for="description">Tell us more</label>
+    <textarea id="description" name="description"
+      rows="4" placeholder="Write a short description..." required></textarea>
 
-    <p class="request-description">
-        Need a scientific calculator for my midterm
-    </p>
+    <button type="submit" class="submit-request">
+      Post Request →
+    </button>
 
-    <button class="accept-btn">Accept Request</button>
+  </form>
 
-    <button class="decline-btn">Decline</button>
+  <nav class="bottom-navigation">
+    <a href="index.html">
+      <span>⌂</span>
+      <small>Home</small>
+    </a>
+    <a href="search.html">
+      <span>⌕</span>
+      <small>Search</small>
+    </a>
+    <a href="request.html" class="selected">
+      <span>▤</span>
+      <small>Requests</small>
+    </a>
+    <a href="profile.html">
+      <span>●</span>
+      <small>Profile</small>
+    </a>
+  </nav>
 
-    <p class="privacy-note">🔒 Your contact details stay private</p>
-
-</section>
-
-<!-- Offers Received -->
-
-<section class="offers-section">
-
-    <h3>Offers Received (2)</h3>
-
-    <!-- Omar's Offer -->
-    <div class="offer-card">
-
-        <div class="profile-icon">👤</div>
-
-        <div class="offer-info">
-            <h4>Omar</h4>
-            <p>Free</p>
-        </div>
-
-        <span class="offer-arrow">➜</span>
-
-    </div>
-
-    <!-- Salma's Offer -->
-    <div class="offer-card">
-
-        <div class="profile-icon">👤</div>
-
-        <div class="offer-info">
-            <h4>Salma</h4>
-            <p>50 EGP/day</p>
-        </div>
-
-        <span class="offer-arrow">➜</span>
-
-    </div>
-
-    <button class="view-offer-btn">View Offer</button>
-
-</section>
-
-
-
-    </main>
-
-    <script src="script.js"></script>
 </body>
 </html>
