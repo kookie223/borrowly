@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nearby Requests - Neighborly</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body class="search-page">
+
+  <header class="search-header">
+    <a href="index.html" class="back-button">←</a>
+    <h1>Nearby Requests</h1>
+  </header>
+
+  <main>
+    <p class="section-label">Find something nearby</p>
+
+    <div class="search-box">
+      <span>⌕</span>
+      <input type="text" id="searchInput" placeholder="Search nearby requests...">
+    </div>
+
+    <div class="category-filters">
+      <button class="active" data-category="All">All</button>
+      <button data-category="Study">Study</button>
+      <button data-category="Tech">Tech</button>
+      <button data-category="Home">Home</button>
+      <button data-category="Tools">Tools</button>
+    </div>
+
+    <section class="requests-section">
+      <div id="requestList">
+
+        <article class="nearby-card" data-category="Study">
+          <div class="item-icon">▦</div>
+          <div class="request-info">
+            <h3>Need a calculator</h3>
+            <p>📍 1.2km away</p>
+            <p>▦ Oct 30–Nov 1</p>
+            <p>For my exams</p>
+          </div>
+          <span class="card-arrow">➜</span>
+        </article>
+
+        <article class="nearby-card" data-category="Tech">
+          <div class="item-icon">▱</div>
+          <div class="request-info">
+            <h3>Need a laptop stand</h3>
+            <p>📍 1.3km away</p>
+            <p>▦ Nov 2–Nov 4</p>
+            <p>To study</p>
+          </div>
+          <span class="card-arrow">➜</span>
+        </article>
+
+        <article class="nearby-card" data-category="Tools">
+          <div class="item-icon">⚒</div>
+          <div class="request-info">
+            <h3>Need a drill</h3>
+            <p>📍 1.5km away</p>
+            <p>▦ Nov 1–Nov 3</p>
+            <p>Small DIY project</p>
+          </div>
+          <span class="card-arrow">➜</span>
+        </article>
+
+      </div>
+
+      <p id="emptyState" class="empty-message" style="display:none;">
+        No requests found.
+      </p>
+    </section>
+  </main>
+
+  <nav class="bottom-navigation">
+    <a href="index.html">
+      <span>⌂</span>
+      <small>Home</small>
+    </a>
+    <a href="search.html" class="selected">
+      <span>⌕</span>
+      <small>Search</small>
+    </a>
+    <a href="request.html">
+      <span>▤</span>
+      <small>Requests</small>
+    </a>
+    <a href="profile.html">
+      <span>●</span>
+      <small>Profile</small>
+    </a>
+  </nav>
+
+</body>
+</html>
