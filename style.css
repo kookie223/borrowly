@@ -22,7 +22,7 @@ body.search-page {
     #c3c9ad;
 }
 
-/* Decorative curved background shapes */
+
 
 body.search-page::before {
   content: "";
@@ -49,7 +49,7 @@ body.search-page::after {
   pointer-events: none;
 }
 
-/* Header */
+
 
 .search-header {
   position: relative;
@@ -83,7 +83,7 @@ body.search-page::after {
   font-size: 24px;
 }
 
-/* Search */
+
 
 .section-label {
   font-size: 13px;
@@ -117,7 +117,7 @@ body.search-page::after {
   color: #34483a;
 }
 
-/* Category buttons */
+
 
 .category-filters {
   display: flex;
@@ -143,7 +143,7 @@ body.search-page::after {
   color: white;
 }
 
-/* Request cards */
+
 
 #requestList {
   display: flex;
@@ -207,7 +207,7 @@ body.search-page::after {
   color: #405746;
 }
 
-/* Bottom navigation */
+
 
 .bottom-navigation {
   position: fixed;
@@ -260,7 +260,7 @@ body.search-page::after {
   }
 }
 
-/* HOME PAGE */
+
 
 body.home-page {
   font-family: Arial, sans-serif;
@@ -414,7 +414,7 @@ body.home-page {
   }
 }
 
-/* CREATE REQUEST PAGE */
+
 
 body.request-page {
   font-family: Arial, sans-serif;
